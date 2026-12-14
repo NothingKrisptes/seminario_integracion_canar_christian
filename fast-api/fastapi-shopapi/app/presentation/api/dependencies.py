@@ -155,7 +155,6 @@ def get_request_password_reset_use_case(
         users, reset_tokens, frontend_url=settings.FRONTEND_URL, debug=settings.debug
     )
 
-
 def get_confirm_password_reset_use_case(
     users: UserRepository = Depends(get_user_repository),
     reset_tokens: PasswordResetRepository = Depends(get_password_reset_repository),
